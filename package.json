@@ -1,0 +1,19 @@
+{
+  "name": "ping-pong",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format": "turbo format",
+    "clean": "turbo clean",
+    "format:root": "biome format . --write",
+    "lint:root": "biome check ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.2.0",
+    "turbo": "^2.2.3"
+  },
+  "workspaces": ["apps/*", "packages/*"],
+  "packageManager": "bun@1.1.34"
+}
